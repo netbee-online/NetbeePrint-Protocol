@@ -1,3 +1,5 @@
+[فارسی](./README-fa.md) | [English](./README.md)
+
 # NetBee Print Integration
 
 This repository provides resources for integrating with **NetBee Print** – a printing solution tailored for embedded and Android-based systems.

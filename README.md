@@ -16,7 +16,7 @@ This file contains:
 - Sample commands and requests
 - Communication flow with NetBee Print service
 
-> Open `print.html` in your browser to get started.
+> Open `printer.html` in your browser to get started.
 
 ## 🛠️ Requirements
 
